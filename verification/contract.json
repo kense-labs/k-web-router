@@ -1,0 +1,8 @@
+{
+  "scope": "按方法和路径分段匹配，冒号参数按顺序捕获，忽略查询串。最多 16 个参数，不做 URL 解码。",
+  "domain": "方法、路径前缀、参数为空和额外路径段的组合。",
+  "mutant": [
+    "    if method != actual || method.len == 0 || !starts_with(path, \"/\") || !starts_with(pattern, \"/\") { return false; }",
+    "    if method == actual || method.len == 0 || !starts_with(path, \"/\") || !starts_with(pattern, \"/\") { return false; }"
+  ]
+}
